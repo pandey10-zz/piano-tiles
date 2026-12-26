@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Piano Tiles</title>
+  <meta name="description" content="A small piano tiles game that plays a real melody as you tap.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%23f4f3ee'/><rect x='4' width='4' height='9' fill='%23141716'/><rect x='12' y='7' width='4' height='9' fill='%23141716'/></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Piano Tiles</h1>
+      <p class="scores">
+        <span>Score <strong id="score">0</strong></span>
+        <span>Best <strong id="best">0</strong></span>
+      </p>
+    </header>
+
+    <div class="board">
+      <canvas id="canvas" aria-label="Game board with four lanes"></canvas>
+
+      <section id="menu" class="menu">
+        <p id="message" class="message" role="status">Tap the black tiles from the bottom up. Don't miss one.</p>
+
+        <fieldset>
+          <legend>Song</legend>
+          <div id="songs"></div>
+        </fieldset>
+
+        <button id="play" type="button">Play</button>
+      </section>
+    </div>
+
+    <p class="help">Keys <kbd>D</kbd> <kbd>F</kbd> <kbd>J</kbd> <kbd>K</kbd>, or tap a lane</p>
+  </main>
+
+  <script src="songs.js"></script>
+  <script src="audio.js"></script>
+  <script src="game.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
